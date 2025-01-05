@@ -1,7 +1,6 @@
-Welcome to the cybercity-glowing-street-repo wiki!
-# Welcome to the Rosa Anime Character Wiki!
+# Welcome to the Cybercity - Glowing street Wiki!
 
-This wiki provides a glimpse into the creation and progress of the **Cyber City-GLowing Street project** and part of my larger Blender journey.
+This wiki provides a glimpse into the creation and progress of the **Cybercity - GLowing Street project** and part of my larger Blender journey.
 
 ---
 
